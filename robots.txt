@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ceij85.github.io/crossworkers-webstie/sitemap.xml
